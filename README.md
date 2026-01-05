@@ -1,4 +1,6 @@
-# toghelp
-Repo for the Hackathon ICTDays - 2014
+# Toghelp
+This repository contains an Android application developed for the ICT Days Hackathon 2014 held in Trento, Italy.
 
-Work with Davide Campigotto e Francesco Boschini.
+The app is designed to provide assistance based on the user’s geolocation. By leveraging location services, it enables users to request or receive help depending on their current position, making support faster and more contextual.
+
+Team: Andrea Sosi, Davide Campigotto e Francesco Boschini
